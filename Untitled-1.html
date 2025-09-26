@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Agnostic Chatbot</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-900 text-white flex flex-col items-center justify-center h-screen p-4">
+
+    <div class="w-full max-w-2xl h-full flex flex-col bg-gray-800 rounded-2xl shadow-2xl">
+        <!-- Header -->
+        <header class="bg-gray-700 p-4 rounded-t-2xl shadow-lg">
+            <h1 class="text-xl md:text-2xl font-bold text-center text-gray-100">Polyglot AI</h1>
+            <p class="text-center text-sm text-gray-400">Your Multilingual Chat Assistant</p>
+        </header>
+
+        <!-- Chat Messages -->
+        <div id="chat-container" class="flex-1 p-6 overflow-y-auto chat-container">
+            <!-- Messages will be appended here -->
+        </div>
+        
+        <!-- Loading Indicator -->
+        <div id="loading-indicator" class="hidden px-6 pb-2">
+             <div class="flex items-center justify-start">
+                <div class="bg-gray-700 p-3 rounded-lg max-w-lg">
+                    <div class="lds-ellipsis"><div></div><div></div><div></div><div></div></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input Form -->
+        <footer class="p-4 bg-gray-800 rounded-b-2xl">
+            <form id="chat-form" class="flex items-center space-x-4">
+                <input type="text" id="chat-input" placeholder="Ask me anything in any language..." class="flex-1 bg-gray-700 border-2 border-transparent focus:border-blue-500 text-white rounded-lg px-4 py-2 text-sm md:text-base outline-none transition-colors duration-300">
+                <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded-lg transition-transform transform hover:scale-105 focus:outline-none">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-send"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                </button>
+            </form>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
